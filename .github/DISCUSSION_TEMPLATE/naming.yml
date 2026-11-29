@@ -1,0 +1,53 @@
+name: Name proposal
+description: Propose a completely new project name to replace Schyr
+title: "[Name] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose a **brand-new** name. Schyr (pronounced *sheer*) stays unless a proposal wins a later poll.
+        Hard gate: bare GitHub org, crates.io, PyPI, and npm must all be free. No `-lang` suffix.
+  - type: input
+    id: proposed-name
+    attributes:
+      label: Proposed name
+      description: Bare name only (no -lang). Example: schyr
+      placeholder: myname
+    validations:
+      required: true
+  - type: input
+    id: pronunciation
+    attributes:
+      label: Pronunciation
+      description: How to say it aloud, with IPA if you know it.
+      placeholder: sheer (/ʃɪər/), rhymes with clear
+    validations:
+      required: true
+  - type: textarea
+    id: meaning
+    attributes:
+      label: Meaning
+      description: Why this name fits the project (see-through intent, reviewable code, …).
+    validations:
+      required: true
+  - type: checkboxes
+    id: hard-gate
+    attributes:
+      label: Hard gate (all required)
+      options:
+        - label: Bare GitHub user/org name is free (`gh api users/<name>` returns 404)
+          required: true
+        - label: crates.io crate name is free
+          required: true
+        - label: PyPI package name is free
+          required: true
+        - label: npm package name is free
+          required: true
+        - label: Name has no `-lang` suffix
+          required: true
+  - type: textarea
+    id: soft-checks
+    attributes:
+      label: Soft checks (optional)
+      description: .dev domain, same-name repos, trademarks, ease of saying aloud.

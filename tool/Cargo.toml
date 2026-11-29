@@ -1,0 +1,11 @@
+[package]
+name = "schyr"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "schyr"
+path = "src/main.rs"

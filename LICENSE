@@ -1,0 +1,8 @@
+# Licensing
+
+Schyr uses a split license model:
+
+- **Mozilla Public License 2.0** (`LICENSE-MPL-2.0`) for the compiler, Target SDK, code generators, conformance suite, and command-line tool.
+- **MIT OR Apache-2.0** (`LICENSE-MIT`, `LICENSE-APACHE`) for the standard library and runtime under `std/`.
+
+User code written in Schyr, and the output of the compiler, belong to the user. See `docs/LICENSE-FAQ.md`.

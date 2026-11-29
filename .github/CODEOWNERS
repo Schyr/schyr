@@ -1,0 +1,11 @@
+# Default
+* @Schyr/core
+
+/compiler/ @Schyr/compiler
+/ir-spec/ @Schyr/compiler
+/target-sdk/ @Schyr/targets
+/targets/ @Schyr/targets
+/conformance/ @Schyr/targets
+/tool/ @Schyr/tooling
+/std/ @Schyr/core
+/docs/ @Schyr/docs

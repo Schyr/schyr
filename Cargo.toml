@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+    "compiler",
+    "target-sdk",
+    "targets/rust",
+    "conformance",
+    "tool",
+    "std",
+]
+
+[workspace.package]
+version = "0.0.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MPL-2.0"
+publish = false
