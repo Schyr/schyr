@@ -4,9 +4,11 @@
 
 Schyr is an open-source language designed so you review **intent, effects, and contracts** instead of thousands of lines of AI-generated diffs. It compiles through a versioned IR to community-built targets (Rust first).
 
+**Website:** [schyr.github.io](https://schyr.github.io/) (GitHub Pages, in the [Schyr.github.io](https://github.com/Schyr/Schyr.github.io) repo).
+
 ## Status
 
-**Phase 0** — project setup. There is no compiler yet. The workspace is a scaffold so licenses, CI, and contribution rules are in place before Phase 1 (pattern prototype) and Phase 2 (syntax, compiler, Target SDK, Rust target).
+**Phase 0 is done; Phase 1 is next.** There is no compiler yet. Phase 1 is a pattern prototype (library, behavior diff, review experiment) before Phase 2 (syntax, compiler, Target SDK, Rust target).
 
 ## Workspace layout
 
