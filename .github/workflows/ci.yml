@@ -15,9 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: dtolnay/rust-toolchain@stable
-        with:
-          components: rustfmt, clippy
+      - uses: Schyr/actions/setup-rust@main
       - name: cargo fmt
         run: cargo fmt --all -- --check
       - name: cargo clippy

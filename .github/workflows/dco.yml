@@ -16,22 +16,4 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - name: Check Signed-off-by
-        env:
-          BASE: ${{ github.event.pull_request.base.sha }}
-          HEAD: ${{ github.event.pull_request.head.sha }}
-        run: |
-          set -euo pipefail
-          missing=0
-          while IFS= read -r sha; do
-            msg=$(git log -1 --format=%B "$sha")
-            if ! printf '%s' "$msg" | grep -qiE '^Signed-off-by: .+ <.+>$'; then
-              echo "::error::Commit $sha is missing a Signed-off-by line"
-              missing=1
-            fi
-          done < <(git rev-list --no-merges "${BASE}..${HEAD}")
-          if [ "$missing" -ne 0 ]; then
-            echo "Add a Signed-off-by trailer to every commit (git commit -s)."
-            exit 1
-          fi
-          echo "All commits are signed off."
+      - uses: Schyr/actions/dco-check@main
